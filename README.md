@@ -70,13 +70,16 @@ Just add `ui: 'true'`... and you get a proper app:
 
 ### 🔧 Can I do it locally?
 
-Of course! As long as you have Arturo installed (along with Nim & a C compiler):
+Partly! As long as you have Arturo installed (along with Nim & a C compiler), you can get a standalone executable:
 
 ```sh
 arturo --bundle hello.art
 ./hello Arturo
 # Hello, Arturo!
 ```
+
+> [!NOTE]
+> Locally, you get a plain executable - and nothing more. The rest (the `.app` bundle, the `.exe` without a console window, the `.AppDir` folder) is the bundler action's job.
 
 ### 🔥 How can I release my app?
 
