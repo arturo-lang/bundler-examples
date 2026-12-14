@@ -2,8 +2,20 @@ name: Bundle
 
 on:
     push:
+        paths-ignore:
+            - 'LICENSE'
+            - '*.md'
+        branches:
+            - main
     pull_request:
+        paths-ignore:
+            - 'LICENSE'
+            - '*.md'
     workflow_dispatch:
+
+concurrency: 
+    group: ${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
 
 jobs:
     # a normal (command-line) app
