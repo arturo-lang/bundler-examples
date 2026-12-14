@@ -5,3 +5,9 @@ hello-ui.exe
 hello-ui.app/
 *.AppDir/
 *.zip
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
