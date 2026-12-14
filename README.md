@@ -2,7 +2,7 @@
 
 <h1>Bundler Examples</h1> 
 
-### Stupid-simple Arturo apps, bundled for every OS<br><br>![License](https://img.shields.io/github/license/arturo-lang/bundler-examples?style=for-the-badge) [![Build Status](https://img.shields.io/github/actions/workflow/status/arturo-lang/bundler-examples/bundle.yml?branch=main&style=for-the-badge)](https://github.com/arturo-lang/bundler-examples/actions)
+### Standalone Arturo apps made stupid-simple,<br>for every OS<br><br>![License](https://img.shields.io/github/license/arturo-lang/bundler-examples?style=for-the-badge) [![Build Status](https://img.shields.io/github/actions/workflow/status/arturo-lang/bundler-examples/bundle.yml?branch=main&style=for-the-badge)](https://github.com/arturo-lang/bundler-examples/actions)
 </div>
 
 ---
