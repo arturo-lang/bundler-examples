@@ -1,0 +1,11 @@
+; a tiny app with a window
+; (no console: it's a "real" app)
+
+webview .title:  "Hello"
+        .width:  400
+        .height: 200
+{
+    <h1 style="font-family: sans-serif; text-align: center">
+        Hello, world!
+    </h1>
+}

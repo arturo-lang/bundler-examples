@@ -1,0 +1,8 @@
+; a tiny command-line app:
+;   hello           => Hello, world!
+;   hello Arturo    => Hello, Arturo!
+
+who: "world"
+unless empty? arg -> who: first arg
+
+print ~"Hello, |who|!"

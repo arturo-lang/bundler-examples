@@ -1,0 +1,44 @@
+name: Bundle
+
+on:
+    push:
+    pull_request:
+    workflow_dispatch:
+
+jobs:
+    # a normal (command-line) app
+    Hello:
+        strategy:
+            fail-fast: false
+            matrix:
+                runner: [ubuntu-latest, ubuntu-24.04-arm, macos-15-intel, macos-latest, windows-latest]
+        runs-on: ${{ matrix.runner }}
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: arturo-lang/bundler@v2
+              with:
+                token: ${{ secrets.GITHUB_TOKEN }}
+                entry: hello.art
+                release: 'true'     # zip it & keep it (in the run's Artifacts)
+
+    # an app with a window
+    HelloUI:
+        strategy:
+            fail-fast: false
+            matrix:
+                runner: [ubuntu-latest, macos-latest, windows-latest]
+        runs-on: ${{ matrix.runner }}
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: arturo-lang/bundler@v2
+              with:
+                token: ${{ secrets.GITHUB_TOKEN }}
+                entry: hello-ui.art
+                ui: 'true'          # it uses `webview`
+                name: Hello         # the app's name, as the user sees it
+                release: 'true'
+                # TODO: remove once the bundler includes these itself
+                # (`webview` needs them internally - Arturo 0.11.0)
+                implicit: 'define, method, case, get, set, switch'
